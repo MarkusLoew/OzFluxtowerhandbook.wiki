@@ -2,7 +2,7 @@
 title: "Introduction"
 bibliography: ./references/References.bib # Replace with your bibliography file name
 nocite: |
-   @burba_eddy_2022, @lloyd_path_2023, @aubinet_eddy_2012, @moore_beginners_2024, @rebmann_icos_2018
+   @burba_eddy_2022, @isaac_ozflux_2017, @lloyd_path_2023, @aubinet_eddy_2012, @moore_beginners_2024, @rebmann_icos_2018, @munger_measurement_2012
 ---
 
 # OzFlux tower handbook
