@@ -41,7 +41,7 @@ Better protection in harsh environments from wildlife, and weather. Matt Northwo
     Custom cover to fit over enclosure:\
 
 ![Custom shade cover for enclosure (Matt Northwood)](images/Matt_shade_cover_image004.jpg)\
-Custom shade cover for enclosure (Matt Northwood)
+Custom shade cover for a Campbell Scientific fibreglass enclosure (Matt Northwood)
 
 # Cable glands, cable entry into enclosures
 
@@ -49,8 +49,10 @@ Custom shade cover for enclosure (Matt Northwood)
 
 The simplest way to feed cables into an enclosure is a simple hole with protective pipe. Once the cables are installed, the hole is sealed with electrical putty against water ingress and wildlife.\
 
--   This is not a good seal as insects and water will still get in! And the electrical putty becomes brittle over time. But it is a simple and fast way to install cables. Campbell Scientific enclosures use this system by default. Such electrical putty is hard to find in Australia (?)
+-   This is not a perfect seal as insects and water will still get in! And the electrical putty becomes brittle over time. Still, it is a simple and fast way to install cables. Campbell Scientific enclosures use this system by default. Such electrical putty is hard to find in Australia (?). Campbell Scientific provides electrical putty with their enclosures.
 -   [LAPP Australia Cable glands](https://lappaustralia.com.au/en/nylon-cable-glands)
+-   [Prysmian R391 Electrical Weatherproof Compound, Supplier 1](https://www.swiftsupplies.com.au/r391-weatherproof-electrical-putty-500gm-kit)
+-   [Prysmian R391 Electrical Weatherproof Compound, Supplier 2](https://www.connectionsolutions.com.au/product/prysmian-bicon-r391-electrical-weatherproof-compound/)
 
 ![Campbell Scientific enclosure with simple cable access and electrical putty as seal (Markus Loew)](images/Wombat_soil_enclosure_putty_PXL_20251023_034123598.jpg)
 
@@ -82,63 +84,6 @@ An alternative to cable glands are skintop cubes. A rectangular frame is install
 
 ![Skintop cube frame and inserts (Markus Loew)](images/Skintop_cube_frame_PXL_20251127_232808077.jpg)
 
-## Riggers
 
-Rigging companies - all operate Australia-wide:
-
-Tower builds, inspections, rigging
-
--   Commconns constructions, 30 Backwater Crt, Kirwans Bridge, Vic 3608, Phone 0407 576 343, Ian Burrowes [ian\@commcons.com.au](mailto:ian@commcons.com.au){.email}, admin\@commcons.com.au
-
--   Karera Pty Ltd, 2/49 Gavenlock Road, Tuggerah, NSW, 2259, Phone 1300 425 905, Joel Dawes [joel.dawes\@karera.com](mailto:joel.dawes@karera.com){.email}, sales\@karera.com, [www.karera.com.au](www.karera.com.au)
-
--   Meridian Communications, A 71 Metrolink Circuit, Campbellfield Vic 3061, Bernie Cunningham, [bcunningham\@meridiancommunications.com.au](mailto:bcunningham@meridiancommunications.com.au){.email}, [www.meridiancommunications.com.au](https://www.meridiancommunications.com.au/)
-
--   High Access Rigging, Ian Grivel, 0418 896 688
-
-## Working at heights competency
-
-Nationally accredited working at heights training
-
-Two training units are essential to work on an Australian tower as mandated by the Australian Government:
-
--   [RIIWHS204E Work safely heights](https://training.gov.au/training/details/RIIWHS204E/unitdetails)
-
--   [ICTTCR203 Use safe rigging practices to climb and perform rescues on telecommunications network structures](https://training.gov.au/training/details/ICTTCR203/unitdetails)
-
-Re-training recommended every two to three years if not competent, or "if not actively working at heights" frequently. \
-The training certificate do not expire officially, but employers or tower owners might require regular re-training regardless. Check with your own OHS team!
-
-### Tower climbing and rescue training courses
-
--   [Pinnacle Safety and Training: Tower climbing and rescue training](https://www.pinnaclesafety.com.au/courses/height-safety/tower-rescue-training)
-
--   [Safety Training Australia: Work Safely at Heights training](https://safetyaustraliatraining.com.au/work-safely-at-heights/)
-
-One-day refresher courses are available for people who already did the full two-day training courses
-
-## Rigging, clamps, mounting hardware
-
-Clamps for installing crossarms, instrumentation, and to build tower elements
-
-Check material compatibility regarding oxidation when connecting steel with aluminium clamps.
-
-Providers for clamps and other mounting hardware:
-
--   [RFI Technology solution](https://www.rfi.com.au/comms-products/installation-components/clamps) provide various clamps, antenna mounts, "bull bar brackets". Their clamps are very solid items, riggers favourite regarding strength and durability.
-
--   [Tubeclamp](https://www.tubeclamp.com.au/) provide smooth round clamps, good for installs where turbulent air flow is a problem, e.g. in vicinity of the anemometer. They provide split clamps for easy install of crossarms too.\
-
-    -   Downside: Only one bolt is securing the connection on each side, hence these are not as rigid as other clamps. Use threadlocker.
-
--   [NuRail](https://www.nurail.com/) The default clamp system for Licor instruments and some Campbell Scientic instruments. Smooth, round clamps to limit air disturbance around instruments. -\
-
-    -   Bolts can seize up after several years.\
-    -   No local Australian distributor, except Campbell Scientific for selected items.\
-    -   imperial tube sizes only, potential issues when working with Australian pipe sizes.
-
--   [Campbell Scientific: Specialised mounts and general clamps, including NuRail](https://www.campbellsci.com.au/) (offer specific instrument mounts, but also general mounting systems, clamps)
-
-![Various clamps for round pipes (Markus Loew)](images/Clamps_PXL_20251127_025544787.jpg)
 
 [Home](./Home.html)
