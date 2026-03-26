@@ -2,17 +2,15 @@
 
 ## Riggers
 
-Rigging companies - all operate Australia-wide:
+For tower builds, tower inspections, rigging, contact the rigging companies below. All operate Australia-wide:
 
-Tower builds, inspections, rigging
+-   Commconns constructions, 30 Backwater Crt, Kirwans Bridge, VIC 3608, Phone 0407 576 343, Ian Burrowes [ian\@commcons.com.au](mailto:ian@commcons.com.au){.email}, admin\@commcons.com.au
 
--   Commconns constructions, 30 Backwater Crt, Kirwans Bridge, Vic 3608, Phone 0407 576 343, Ian Burrowes [ian\@commcons.com.au](mailto:ian@commcons.com.au){.email}, admin\@commcons.com.au
+-   High Access Rigging, Ian Grivel, 0418 896 688
 
 -   Karera Pty Ltd, 2/49 Gavenlock Road, Tuggerah, NSW, 2259, Phone 1300 425 905, Joel Dawes [joel.dawes\@karera.com](mailto:joel.dawes@karera.com){.email}, sales\@karera.com, [www.karera.com.au](www.karera.com.au)
 
--   Meridian Communications, A 71 Metrolink Circuit, Campbellfield Vic 3061, Bernie Cunningham, [bcunningham\@meridiancommunications.com.au](mailto:bcunningham@meridiancommunications.com.au){.email}, [www.meridiancommunications.com.au](https://www.meridiancommunications.com.au/)
-
--   High Access Rigging, Ian Grivel, 0418 896 688
+-   Meridian Communications, A 71 Metrolink Circuit, Campbellfield VIC 3061, Bernie Cunningham, [bcunningham\@meridiancommunications.com.au](mailto:bcunningham@meridiancommunications.com.au){.email}, [www.meridiancommunications.com.au](https://www.meridiancommunications.com.au/)
 
 ## Working at heights competency
 
@@ -22,8 +20,8 @@ Two nationally accredited training units are essential to work on an Australian 
 
 -   [ICTTCR203 Use safe rigging practices to climb and perform rescues on telecommunications network structures](https://training.gov.au/training/details/ICTTCR203/unitdetails)
 
-Re-training recommended every two to three years if not competent, or "if not actively working at heights" frequently.\
-The training certificate do not expire officially, but employers or tower owners might require regular re-training regardless. Check with your own OHS team!
+Re-training is recommended every two to three years if not competent, or "if not actively working at heights" frequently.\
+The training certificates do not expire officially by law, but employers or tower owners might require regular re-training regardless. Check with your OHS team!
 
 ### Tower climbing and rescue training courses
 
@@ -31,27 +29,30 @@ The training certificate do not expire officially, but employers or tower owners
 
 -   [Safety Training Australia: Work Safely at Heights training](https://safetyaustraliatraining.com.au/work-safely-at-heights/)
 
-One-day refresher courses are available for people who already did the full two-day training courses
+Ensure the training covers both, RIIWHS204E and ICTTCR203!\
+One-day refresher courses are available for people who already did the full two-day training courses.
 
 ## Climbing gear
 
-Two persons must be present when climbing a tower. Each person must have a full set of climbing gear. Items must comply with the Australian Safety ratings.
+Two persons must be present when climbing a tower. Each person must have a full set of climbing safety gear and work gear. Items must comply with the Australian Safety ratings.
+
+See [Tower Climbing equipment (Heightdynamics)](https://www.heightdynamics.com.au/tower-climbing-tools-for-telco-workers/) for details.
 
 -   Harness
 
 -   Helmet
 
--   Twin-hooks, twin fall arrest lanyard
+-   Twin-hooks, ie twin fall arrest lanyard
 
 -   Work positioning lanyard (Pole strap or e.g. Petzl Grillon)
 
--   Tower rescue kit (see below)
+-   Tower rescue kit (pulley system, dogbone, descender, etc, ..., see detailed list and link below)
 
 -   static work rope (longer than height of tower)
 
 -   static rescue rope 11 mm OD (longer than height of tower), Australian Standard 4142.3
 
--   Ladsafe compatible with the ladsafe rope system on the tower
+-   Ladsafe detachable cable sleeve, fall arrest system compatible with the ladsafe rope system on the tower
 
 -   small first aid kit
 
@@ -73,27 +74,32 @@ Two persons must be present when climbing a tower. Each person must have a full 
 
 -   gloves
 
-See [Tower Climbing equipment (Heightdynamics)](https://www.heightdynamics.com.au/tower-climbing-tools-for-telco-workers/) for details.
+Yearly climbing gear inspections by a certified inspector are required. Contact rigging companies to schedule inspection.
 
 ## Pick-off tower rescue
 
-A short, non-comprehensive overview on the pick-off rescue technique that allows you to rescue a stranded colleague from the tower. This list does not replace accredited training sessions. **Follow the instructions at your own risk!**
+A short, non-comprehensive, and unofficial, ***not certified*** overview on the pick-off rescue technique that allows you to rescue a stranded colleague from the tower. This list does not replace accredited training sessions. **Follow the instructions at your own risk!**
 
-This procedure is only to be performed by a qualified and competent operator!
+**This procedure is only to be performed by a qualified and competent operator!**
 
-Training and familiarity with the procedure is required. This is a short overview on the steps
+Training and familiarity with the procedure is required. This is a short overview on the steps s a reminder. The instructions might be incomplete or might not cover your situation.
 
 [Description Rope Access Pick-Off Rescue for Tower Workers (Rigging Lab)](https://rigginglabacademy.com/rope-access-pick-off-rescue-for-tower-workers/)
 
 -   Alert emergency services before climbing up on the tower
 
+-   Look after your own safety first, only climb and help if you're competent and trained in the rescue procedure!
+
 -   Gather rescue kit:\
-    rope, longer than tower height, with figure8 knot at the end, sling, carabiner for securing the rope on the tower\
+    harness\
+    helmet\
+    static rope, 11 mm OD, longer than tower height, with figure8 knot at the top end and knot at the lower end\
+    sling, carabiner for securing the rope on the tower\
     twin-hooks\
+    work positioning lanyard (pole-strap, Petzl Grillon)\
     pulley system (Petzl Jag)\
     Petzl ID with additional carabiner for rope brake to safely lower two people\
     dog bone, ie two carabiners connected with short sling\
-    work positioning lanyard (pole-strap, Petzl Grillon)\
     additional carabiners\
     radio\
     mobile phone\
@@ -107,17 +113,17 @@ Training and familiarity with the procedure is required. This is a short overvie
 
 -   descent back down to casualty, establish safe work position using twin hooks, staff pole
 
--   Use pulley system to lift casualty towards you, pulley connects harness anchor points of both persons
+-   use pulley system to lift casualty towards you, pulley connects harness anchor points of both persons
 
--   Connect harness main anchor point of victim to your harness main anchor point using dog bone (two carabiners connected via short sling, or two carabiners connected with dogbone)
+-   connect harness main anchor point of victim to your harness main anchor point using dog bone (two carabiners connected via short sling, or two carabiners connected with dogbone, or y-lanyard)
 
--   Feed rope through descender (Petzl ID), double check correct direction, AND loop rope through carabine on secondary harness (hip) anchor point as brake (because the Petzl ID is only rated for one person!)
+-   feed rope through descender (Petzl ID), double check correct direction, AND loop rope through carabine on secondary harness (hip) anchor point as brake (because the Petzl ID is only rated for one person!)
 
 -   ensure safe connection between victim and you
 
 -   when victim is safely connected to rescuer, remove any ladsafe, pole-strap, safety device etc between victim and tower.
 
--   descend the tower on rope using Grillon and carabine rope brake
+-   descend the tower on rope using both Grillon and carabine rope brake
 
 -   continue delivering first aid to the victim until emergency services arrive
 
@@ -129,7 +135,7 @@ Check material compatibility regarding oxidation when connecting steel with alum
 
 Providers for clamps and other mounting hardware:
 
--   [RFI Technology solution](https://www.rfi.com.au/comms-products/installation-components/clamps) provide various clamps, antenna mounts, "bull bar brackets". Their clamps are very solid items, a riggers favourite regarding strength and durability.
+-   [RFI Technology Solutions](https://www.rfi.com.au/comms-products/installation-components/clamps) provide various clamps, antenna mounts, "bull bar brackets". Their clamps are very solid items, a riggers favourite regarding strength and durability.
 
 -   [Tubeclamp](https://www.tubeclamp.com.au/) provide smooth round clamps, good for installs where turbulent air flow is a problem, e.g. in vicinity of the anemometer. They provide split clamps for easy install of crossarms too.
 
@@ -154,3 +160,7 @@ Providers for clamps and other mounting hardware:
 Buy metal, steel, aluminum poles at your locat steel and aluminium merchant
 
 Aluminum and steel tubing usually have in-compatible diameters
+
+Connections between steel and aluminium can become oxidised
+
+[Home](./Home.html)
